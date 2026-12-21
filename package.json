@@ -1,0 +1,13 @@
+{
+  "name": "nexfx-price-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker + Durable Object: one shared Finnhub WebSocket for all NEXFX visitors (API key stays secret).",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
