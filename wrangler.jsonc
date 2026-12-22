@@ -1,0 +1,10 @@
+{
+  "name": "nexfx-al",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "durable_objects": {
+    "bindings": [{ "name": "HUB", "class_name": "PriceHub" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PriceHub"] }],
+  "vars": { "ALLOWED_ORIGINS": "https://muhammetdabul.github.io" }
+}
